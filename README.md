@@ -1,8 +1,8 @@
-### RL-Bot
+# Path Following Bot
 
 This was a line following robot in a CoppeliaSim environment that was trained using Q-Learning for Stage 1 of the eYantra Robotics Competition by IIT Bombay
 
-Submission Videos:
+### Submission Videos:
 PID Task: ![YouTube](https://youtu.be/mS6RmyaDHQ0)
 
 RL_Task (Older): ![YouTube](https://youtu.be/-CXNGZGgCRc)
